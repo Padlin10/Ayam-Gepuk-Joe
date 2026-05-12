@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayam Gepuk Joe - Menu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-red: #d32f2f;
+            --primary-orange: #f57c00;
+            --dark-black: #1a1a1a;
+            --white: #ffffff;
+            --light-gray: #f4f4f4;
+            --whatsapp-green: #25d366;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--white); color: var(--dark-black); line-height: 1.6; padding-bottom: 100px; }
+        
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+        }
+        .hero h1 { font-size: 2.2rem; font-weight: 800; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .price-tag { background: var(--primary-orange); color: white; padding: 8px 20px; border-radius: 50px; font-size: 1.3rem; font-weight: 800; display: inline-block; margin-top: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+
+        /* Content Section */
+        .section { padding: 30px 20px; max-width: 600px; margin: 0 auto; }
+        .section-title { text-align: center; margin-bottom: 25px; color: var(--primary-red); font-weight: 800; font-size: 1.5rem; text-transform: uppercase; border-bottom: 3px solid var(--primary-orange); display: inline-block; left: 50%; position: relative; transform: translateX(-50%); }
+
+        /* Menu Card Styling */
+        .menu-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-left: 6px solid var(--primary-orange);
+            transition: 0.3s;
+        }
+        .menu-card:hover { transform: translateY(-5px); }
+        .menu-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        .menu-top h3 { color: var(--primary-red); font-size: 1.2rem; font-weight: 700; }
+        .menu-top .price { font-weight: 800; font-size: 1.2rem; color: var(--dark-black); background: #fff3e0; padding: 2px 10px; border-radius: 8px; }
+        .menu-desc { font-size: 0.95rem; color: #555; }
+
+        /* COD Info */
+        .cod-info {
+            background: #fff3e0;
+            color: #e65100;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 700;
+            margin: 20px 0 30px;
+            border: 2px dashed var(--primary-orange);
+        }
+
+        /* Highlights */
+        .highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 30px; }
+        .h-item { background: var(--light-gray); padding: 15px; border-radius: 12px; text-align: center; font-size: 0.85rem; font-weight: 600; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .h-item i { display: block; color: var(--primary-red); margin-bottom: 5px; font-size: 1.3rem; }
+
+        /* Sticky WhatsApp Button */
+        .btn-whatsapp {
+            background-color: var(--whatsapp-green);
+            color: white;
+            padding: 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 400px;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse { 0% { transform: translateX(-50%) scale(1); } 50% { transform: translateX(-50%) scale(1.05); } 100% { transform: translateX(-50%) scale(1); } }
+
+        .footer { text-align: center; padding: 40px 20px; background: var(--dark-black); color: #888; font-size: 0.85rem; }
+        .footer b { color: white; }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Ayam Gepuk Joe</h1>
+        <p>Pedas Berapi, Ayam Rangup!</p>
+        <div class="price-tag">RM 8 Sahaja</div>
+    </section>
+
+    <div class="section">
+        <h2 class="section-title">Menu Pilihan</h2>
+        
+        <div class="menu-card">
+            <div class="menu-top">
+                <h3>Ayam Gepuk A</h3>
+                <span class="price">RM 8</span>
+            </div>
+            <p class="menu-desc">Ayam + Nasi + Kubis + Sambal + Kicap</p>
+        </div>
+
+        <div class="menu-card">
+            <div class="menu-top">
+                <h3>Ayam Gepuk B</h3>
+                <span class="price">RM 10</span>
+            </div>
+            <p class="menu-desc">Ayam + Nasi Lebih + Kubis + Sambal Lebih + Kicap + Timun Batang</p>
+        </div>
+
+        <div class="cod-info">
+            <i class="fas fa-motorcycle"></i> Caj COD: RM 2 (Area Tembila)
+        </div>
+
+        <div class="highlights">
+            <div class="h-item"><i class="fas fa-fire"></i> Sambal Padu</div>
+            <div class="h-item"><i class="fas fa-drumstick-bite"></i> Ayam Crispy</div>
+            <div class="h-item"><i class="fas fa-wallet"></i> Harga Murah</div>
+            <div class="h-item"><i class="fas fa-thumbs-up"></i> Portion Puas</div>
+        </div>
+    </div>
+
+    <a href="https://wa.me/60193297311?text=Saya%20nak%20order%20Ayam%20Gepuk%20Joe" class="btn-whatsapp">
+        <i class="fab fa-whatsapp"></i> Order Sekarang di WhatsApp
+    </a>
+
+    <div class="footer">
+        <p><b>Lokasi:</b> Area Besut, Terengganu</p>
+        <p><b>WhatsApp:</b> 019-3297311</p>
+        <p style="margin-top: 10px;">&copy; 2026 Ayam Gepuk Joe. Semua Hak Terpelihara.</p>
+    </div>
+
+</body>
+</html>
